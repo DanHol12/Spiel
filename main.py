@@ -3,8 +3,11 @@ import pygame
 pygame.init()
 
 #Fenster
-RESOLUTION = (1920, 1080) #Touple ist die datentyp a.k.a. Box
+RESOLUTION = (1080, 720) #Touple ist die datentyp a.k.a. Box
 fenster = pygame.display.set_mode(RESOLUTION)
+
+#Player
+player = pygame.Rect(0, 0, 100, 100)
 
 #Game loop
 while True:
@@ -14,8 +17,7 @@ while True:
         if event.type == pygame.QUIT:
             exit()
     
-    #Fenster Farbieren
+    #Render
     fenster.fill((251, 162, 43))
-
-#Render
+    pygame.draw.rect(fenster,(195, 43, 251), player)
     pygame.display.flip()
