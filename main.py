@@ -3,7 +3,7 @@ import pygame
 pygame.init()
 
 #Fenster
-RESOLUTION = (1024, 768)
+RESOLUTION = (1920, 1080) #Touple ist die datentyp a.k.a. Box
 fenster = pygame.display.set_mode(RESOLUTION)
 
 #Game loop
@@ -14,6 +14,8 @@ while True:
         if event.type == pygame.QUIT:
             exit()
     
-    fenster.fill("green")
+    #Fenster Farbieren
+    fenster.fill((251, 162, 43))
 
+#Render
     pygame.display.flip()
